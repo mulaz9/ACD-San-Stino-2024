@@ -39,7 +39,7 @@ ul {
 }
 
 .section {
-  scroll-margin: 50px;
+  scroll-margin: 100px;
 
   &.default {
     background-color: $sectionDefaultColor;
@@ -84,6 +84,14 @@ ul {
       padding-bottom: 60px;
     }
   }
+
+  &:not(#main_content, #contatti, #map) {
+    box-shadow: $box-shadow-section;
+  }
+}
+
+.light_bg {
+  background-color: $light-color;
 }
 
 .hidden {
@@ -98,6 +106,10 @@ ul {
   margin-top: 0;
   margin-bottom: 30px;
   line-height: $lineHeightTitle;
+
+  @include media_Laptop() {
+    font-size: $fontSizeTitle;
+  }
 
   @include media_Mobile() {
     font-size: $fontSizeTitleSmall;
@@ -160,7 +172,9 @@ p {
 }
 
 .the_content {
-  font-size: $fontSizeMedium;
+  @include media_DesktopLarger() {
+    font-size: $fontSizeMedium;
+  }
 }
 
 .btns {
@@ -215,6 +229,7 @@ p {
   position: fixed;
   bottom: 30px;
   left: 15px;
+  z-index: 100;
 
   &:hover {
     cursor: pointer;
@@ -231,5 +246,12 @@ p {
       border-radius: $radius;
       border: 1px solid $primary-color;
     }
+  }
+}
+
+#squad_list {
+  padding-bottom: 80px;
+  @include media_Mobile() {
+    padding-bottom: 60px;
   }
 }
