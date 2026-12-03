@@ -41,9 +41,10 @@
 
         .category_link {
           padding: 10px 15px;
-          background-color: $sectionLightColor;
+          background-color: $secondary-color;
           border-radius: $radius;
           font-size: $fontSizeSmall;
+          opacity: 0.9;
         }
       }
     }

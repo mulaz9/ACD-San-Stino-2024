@@ -65,7 +65,7 @@ if ($isEnabled) {
                                         <?php } ?>
                                         <?php if ($readMoreEnabled) { ?>
                                             <div class="btns_wrap">
-                                                <div class="btn read_more"><a href="<?php echo $postUrl; ?>">Read more</a></div>
+                                                <div class="btn read_more"><a href="<?php echo $postUrl; ?>">Scopri di più</a></div>
                                             </div>
                                         <?php  } ?>
                                     </div>
@@ -96,7 +96,7 @@ if ($isEnabled) {
                                         <?php } ?>
                                         <?php if ($readMoreEnabled) { ?>
                                             <div class="btns_wrap">
-                                                <div class="btn read_more"><a href="<?php echo $postUrl; ?>">Read more</a></div>
+                                                <div class="btn read_more"><a href="<?php echo $postUrl; ?>">Scopri di più</a></div>
                                             </div>
                                         <?php  } ?>
                                     </div>

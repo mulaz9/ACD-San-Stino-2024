@@ -196,7 +196,6 @@ $radius: 16px;
     background: $backgorund;
     border: $border;
     font-family: $secondFont;
-    text-transform: capitalize;
     @include transition();
 
     &:hover {

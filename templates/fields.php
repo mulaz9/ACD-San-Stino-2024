@@ -777,6 +777,73 @@ function my_acf_add_local_field_groups()
         'hide_on_screen' => '',
     ));
 
+    ///////////////////////// Social Feed (Smash Balloon) /////////////////////////
+    acf_add_local_field_group(array(
+        'key' => 'group_social_feed',
+        'title' => 'Social Feed Fields',
+        'fields' => array(
+            array(
+                'key' => 'social_feed_tab',
+                'name' => 'social_feed_tab',
+                'label' => 'Social Feed',
+                'type' => 'tab',
+                'placement' => 'left',
+            ),
+            array(
+                'key' => 'social_feed_enable',
+                'name' => 'social_feed_enable',
+                'label' => 'Abilita blocco',
+                'type' => 'true_false',
+                'ui' => 1,
+                'ui_on_text' => 'Si',
+                'ui_off_text' => 'No',
+                'default_value' => 0,
+                'wrapper' => [
+                    'width' => '30%'
+                ]
+            ),
+            array(
+                'key' => 'social_feed_bg_color',
+                'name' => 'social_feed_bg_color',
+                'label' => 'Colore di sfondo',
+                'type' => 'select',
+                'choices' => array(
+                    'default' => 'Default (Bianco)',
+                    'light' => 'Light (Grigio chiaro)',
+                    'dark' => 'Dark (Grigio scuro)',
+                ),
+                'default_value' => 'default',
+                'instructions' => 'Selezionare il colore di sfondo',
+                'wrapper' => [
+                    'width' => '35%'
+                ],
+            ),
+            array(
+                'key' => 'social_feed_title',
+                'name' => 'social_feed_title',
+                'label' => 'Titolo',
+                'type' => 'text',
+                'instructions' => 'Inserire il titolo della sezione',
+                'wrapper' => [
+                    'width' => '35%'
+                ],
+            ),
+            array(
+                'key' => 'social_feed_shortcode',
+                'name' => 'social_feed_shortcode',
+                'label' => 'Shortcode Smash Balloon',
+                'type' => 'text',
+                'instructions' => 'Incollare lo shortcode del feed (es. [instagram-feed] oppure [instagram-feed feed=1])',
+            ),
+        ),
+        'menu_order' => 0,
+        'position' => 'normal',
+        'style' => 'default',
+        'label_placement' => 'top',
+        'instruction_placement' => 'label',
+        'hide_on_screen' => '',
+    ));
+
     ///////////////////////// Classifiche Campionato /////////////////////////
 
     acf_add_local_field_group(array(

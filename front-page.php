@@ -11,6 +11,7 @@ $classifica_bg = $prima_squadra_data->classifica_campionato_bg;
 get_template_part('partials/boxes/slideshow');
 get_template_part('partials/boxes/main_content');
 get_template_part('partials/boxes/post_preview');
+get_template_part('partials/boxes/social_feed');
 get_template_part('partials/boxes/uploads');
 
 ?>

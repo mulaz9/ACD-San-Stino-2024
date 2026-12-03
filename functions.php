@@ -22,6 +22,7 @@ require_once(TEMPLATES . 'assets.php');
 require_once(TEMPLATES . 'custom-post-type.php');
 require_once(INCLUDES . 'data_handler.php');
 require_once(INCLUDES . 'breadcrumbs.php');
+require_once(INCLUDES . 'nav-menu.php');
 
 
 register_nav_menus(array(
