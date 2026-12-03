@@ -196,6 +196,73 @@ function site_options_add_local_field_groups()
                     ),
                 )
             ),
+            array(
+                'key' => 'facebook_tab',
+                'name' => 'facebook_tab',
+                'label' => 'Facebook',
+                'type' => 'tab',
+                'placement' => 'left'
+            ),
+            array(
+                'key' => 'facebook_app_id',
+                'name' => 'facebook_app_id',
+                'label' => 'App ID',
+                'type' => 'text',
+                'instructions' => 'Da Meta for Developers, nell\'app usata per il sito.',
+                'wrapper' => [
+                    'width' => '40%'
+                ]
+            ),
+            array(
+                'key' => 'facebook_app_secret',
+                'name' => 'facebook_app_secret',
+                'label' => 'App Secret',
+                'type' => 'password',
+                'instructions' => 'Resta nel database del sito. Se il campo è vuoto al salvataggio, il secret già presente non viene cancellato.',
+                'wrapper' => [
+                    'width' => '30%'
+                ]
+            ),
+            array(
+                'key' => 'facebook_config_id',
+                'name' => 'facebook_config_id',
+                'label' => 'ID configurazione',
+                'type' => 'text',
+                'instructions' => 'In Facebook Login for Business, sezione Configurazioni. È l\'ID numerico della configurazione, non l\'App ID.',
+                'wrapper' => [
+                    'width' => '30%'
+                ]
+            ),
+            array(
+                'key' => 'facebook_connect',
+                'name' => 'facebook_connect',
+                'label' => 'Collegamento',
+                'type' => 'message',
+                'message' => '',
+                'new_lines' => '',
+                'esc_html' => 0,
+            ),
+            array(
+                'key' => 'facebook_page_id',
+                'name' => 'facebook_page_id',
+                'label' => 'ID o username della Pagina',
+                'type' => 'text',
+                'instructions' => 'Si compila da solo con Connetti con Facebook. In alternativa: username (es. acdsanstino) oppure ID numerico.',
+                'wrapper' => [
+                    'width' => '40%'
+                ]
+            ),
+            array(
+                'key' => 'facebook_page_token',
+                'name' => 'facebook_page_token',
+                'label' => 'Token di accesso della Pagina',
+                'type' => 'textarea',
+                'rows' => 3,
+                'instructions' => 'Si compila da solo con Connetti con Facebook. Non viene mostrato nel sito.',
+                'wrapper' => [
+                    'width' => '60%'
+                ]
+            ),
         ),
 
         'location' => array(

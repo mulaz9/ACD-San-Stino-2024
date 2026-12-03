@@ -23,6 +23,8 @@ require_once(TEMPLATES . 'custom-post-type.php');
 require_once(INCLUDES . 'data_handler.php');
 require_once(INCLUDES . 'breadcrumbs.php');
 require_once(INCLUDES . 'nav-menu.php');
+require_once(INCLUDES . 'facebook_feed.php');
+require_once(INCLUDES . 'facebook_connect.php');
 
 
 register_nav_menus(array(

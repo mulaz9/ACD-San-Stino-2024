@@ -777,7 +777,7 @@ function my_acf_add_local_field_groups()
         'hide_on_screen' => '',
     ));
 
-    ///////////////////////// Social Feed (Smash Balloon) /////////////////////////
+    ///////////////////////// Social Feed (Facebook) /////////////////////////
     acf_add_local_field_group(array(
         'key' => 'group_social_feed',
         'title' => 'Social Feed Fields',
@@ -829,11 +829,18 @@ function my_acf_add_local_field_groups()
                 ],
             ),
             array(
-                'key' => 'social_feed_shortcode',
-                'name' => 'social_feed_shortcode',
-                'label' => 'Shortcode Smash Balloon',
-                'type' => 'text',
-                'instructions' => 'Incollare lo shortcode del feed (es. [instagram-feed] oppure [instagram-feed feed=1])',
+                'key' => 'social_feed_count',
+                'name' => 'social_feed_count',
+                'label' => 'Numero di post',
+                'type' => 'number',
+                'default_value' => 6,
+                'min' => 1,
+                'max' => 12,
+                'step' => 1,
+                'instructions' => 'Ultimi post della Pagina Facebook. ID e token si impostano in Opzioni sito, scheda Facebook.',
+                'wrapper' => [
+                    'width' => '30%'
+                ],
             ),
         ),
         'menu_order' => 0,

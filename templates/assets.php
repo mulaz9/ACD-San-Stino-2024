@@ -6,7 +6,7 @@ function enqueueAssets()
     wp_enqueue_style(' add_google_fonts ', 'https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Poppins:wght@300;700&display=swap', false);
 
     if (!is_admin()) {
-        wp_enqueue_style('main-css', get_template_directory_uri() . '/css/main.min.css');
+        wp_enqueue_style('main-css', get_template_directory_uri() . '/css/main.min.css', array(), '1.0.1');
         wp_enqueue_style('swiper-css', 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css');
         wp_enqueue_style('fancybox-css', 'https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css');
     }
@@ -19,6 +19,7 @@ function enqueueAssets()
     wp_register_script('anchors-js', get_template_directory_uri() . '/js/anchors.min.js', array(), '1.0.0', true);
     wp_register_script('post_preview-js', get_template_directory_uri() . '/js/post_preview.min.js', array('swiper-js'), '1.0.0', true);
     wp_register_script('sponsor-js', get_template_directory_uri() . '/js/sponsor.min.js', array('swiper-js'), '1.0.0', true);
+    wp_register_script('social-feed-js', get_template_directory_uri() . '/js/social_feed.min.js', array('swiper-js'), '1.0.1', true);
 
     wp_enqueue_script('font-awesome');
     wp_enqueue_script('fancybox-js');
@@ -60,6 +61,10 @@ function blocksAssets()
 
     if (is_page_template('template-squadra.php')) {
         wp_enqueue_script('anchors-js');
+    }
+
+    if (get_field('social_feed_enable', get_the_ID())) {
+        wp_enqueue_script('social-feed-js');
     }
 }
 

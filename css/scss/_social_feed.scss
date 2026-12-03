@@ -1,9 +1,183 @@
 #social_feed {
-  .social_feed_embed {
-    width: 100%;
+  .facebook_feed_notice {
+    margin: 0 0 24px;
+    padding: 14px 18px;
+    border-radius: $radius;
+    background-color: #fff4e5;
+    color: #333;
+  }
 
-    iframe {
-      max-width: 100%;
+  .facebook_feed_carousel {
+    position: relative;
+  }
+
+  .facebook_feed_slider {
+    overflow: hidden;
+  }
+
+  .swiper-slide {
+    height: auto;
+    display: flex;
+  }
+
+  .facebook_feed_item {
+    width: 100%;
+    height: 100%;
+    background-color: $bodyBg;
+    border: 2px solid $primary-color;
+    border-radius: $radius;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    .thumb {
+      display: block;
+      flex-shrink: 0;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background-color: $sectionLightColor;
+
+      img {
+        @include objectfit_image();
+        transition: transform 0.3s ease-in-out;
+      }
+    }
+
+    &:hover img {
+      transform: scale(1.06);
+    }
+
+    .description_wrap {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 24px 22px 28px;
+    }
+
+    .post_date {
+      font-style: italic;
+      font-size: $fontSizeSmall;
+      color: $medium-color;
+    }
+
+    .post_title {
+      color: $titleColor;
+      font-family: $secondFont;
+      font-size: $fontSizeMedium;
+      font-weight: 700;
+      line-height: $lineHeightTitle;
+      text-decoration: none;
+      &:hover {
+        color: $primary-color;
+      }
+    }
+
+    .description {
+      line-height: $lineHeight;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: calc(1.6em * 3);
+
+      &.is_animating {
+        transition: max-height 0.45s ease;
+      }
+
+      &.is_expandable {
+        cursor: pointer;
+      }
+
+      &.is_expanded {
+        display: block;
+        -webkit-line-clamp: unset;
+        min-height: 0;
+      }
+    }
+
+    .read_more {
+      align-self: flex-start;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: $primary-color;
+      font-family: $secondFont;
+      font-size: $fontSizeSmall;
+      font-weight: 700;
+      cursor: pointer;
+
+      &[hidden] {
+        display: none;
+      }
+    }
+  }
+
+  .swiper-pagination {
+    position: relative;
+    margin-top: 28px;
+
+    @include media_ExcludePhone() {
+      display: none;
+    }
+  }
+
+  .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: $primary-color;
+    opacity: 0.35;
+  }
+
+  .swiper-pagination-bullet-active {
+    opacity: 1;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: $primary-color;
+
+    @include media_Phone() {
+      display: none;
+    }
+  }
+
+  .swiper-button-next {
+    right: 0;
+  }
+
+  .swiper-button-prev {
+    left: 0;
+  }
+
+  .btns {
+    margin-top: 48px;
+  }
+
+  @include media_AllDesktop() {
+    .facebook_feed_slider {
+      overflow: visible;
+    }
+
+    .swiper-wrapper {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: $postsGridGap;
+      transform: none;
+    }
+
+    .swiper-slide {
+      width: auto;
+      height: auto;
+      margin: 0;
+      display: flex;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      display: none;
     }
   }
 }
